@@ -13,7 +13,7 @@ Jump to [What I'm Doing](#what-im-doing) · [Homelab](#homelab) · [Labs & Notes
 
 * **Personal Log:** Using GitHub as a working journal to document what I build, break, fix, and learn.
 * **Hands-On Focus:** Repurposed hardware, Ubuntu Server & Docker, Cisco Packet Tracer topologies, Microsoft 365 & Entra ID, and CLI/AI workflows.
-* **Homelab: Ubuntu Server ran lab where I'm learning how everything works as I go through from learning Linux through to learning the Terminal
+* **Homelab:** Ubuntu Server ran lab where I'm learning how everything works as I go through from learning Linux through to learning the Terminal
 * **Learning Style:** Building things step by step, writing down what went wrong and how it got resolved, and keeping half-baked or private projects off the front page.
 
 ---
