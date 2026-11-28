@@ -2,8 +2,8 @@
 
 # Hi, I'm Kaleb 👋
 
-**ICT Support & Homelab Builder | Canberra, ACT**  
-Jump to [The Basics](#the-basics) · [Homelab](#homelab--infrastructure) · [Labs & Docs](#labs--documentation) · [Connect](#connect)
+**Tinkering with Linux, homelab gear, networking labs, and AI workflows**  
+Jump to [What I'm Doing](#what-im-doing) · [Homelab](#homelab) · [Labs & Notes](#labs--notes) · [Links](#links)
 
 </div>
 
@@ -11,39 +11,44 @@ Jump to [The Basics](#the-basics) · [Homelab](#homelab--infrastructure) · [Lab
 
 ## The Basics
 
-* **Goal:** Building a career in ICT Service Desk, Systems / Application Support, and Managed Services across Canberra (MSP & APS).
-* **Hands-On Lab:** Repurposed hardware homelab + Cisco Packet Tracer network topologies + documented troubleshooting logs.
-* **Core Focus:** Frontline technical support, Microsoft 365 & Entra ID, basic networking & routing, Docker containers, and clear documentation.
-* **Work Eligibility:** Australian citizen based in Canberra, ACT · Full driver's licence · Security clearance eligible.
+* **Personal Log:** Using GitHub as a working journal to document what I build, break, fix, and learn—not a resume or job pitch.
+* **Hands-On Focus:** Repurposed hardware, Ubuntu Server & Docker, Cisco Packet Tracer topologies, Microsoft 365 & Entra ID, and CLI/AI workflows.
+* **Homelab: Ubuntu Server ran lab where I'm learning how everything works as I go through from learning Linux through to learning the Terminal
+* **Learning Style:** Building things step by step, writing down what went wrong and how it got resolved, and keeping half-baked or private projects off the front page.
 
 ---
 
-## Homelab & Infrastructure
+## Homelab
 
-I use repurposed hardware and overlay networking to practice real-world systems administration, container deployment, and fault isolation without exposing services to the public internet.
+Running small experiments on repurposed hardware and a private overlay mesh so services stay off the public internet while I learn how systems fit together.
 
 ```mermaid
 flowchart LR
-    MBA["M3 MacBook Air<br/>(Admin & Browser)"] -- "Tailscale Mesh" --> MB["2010 MintBook Pro<br/>(Wi-Fi to Ethernet Bridge)"]
-    MB -- "10.42.0.x LAN" --> OPT["Dell OptiPlex 390<br/>(optiplex-lab1 · Ubuntu Server)"]
-    OPT --- JEL["Docker: Jellyfin<br/>(100.115.17.59:8096)"]
+    MBA["M3 MacBook Air<br/>(Admin & Browser)"] -- "Tailscale Mesh" --> MB["2010 MacBook Pro<br/>(Linux Mint · Wi-Fi to Ethernet Bridge)"]
+    MB -- "Ethernet Bridge" --> OPT["Dell OptiPlex 390<br/>(Ubuntu Server · Docker)"]
+    OPT --- JEL["Docker: Jellyfin<br/>(Private Mesh Only)"]
 ```
+### Dell OptiPlex 390
 
-* **`optiplex-lab1` (Dell OptiPlex 390):** Running Ubuntu Server, Docker Engine + Docker Compose, and a containerized **Jellyfin** media server reachable privately over **Tailscale** (`100.115.17.59:8096`).
-* **`mintbook` (2010 MacBook Pro):** Configured as a headless, lid-closed Linux Mint Wi-Fi-to-Ethernet bridge with remote access (`xrdp`) and power/thermal tuning.
-* **What I Document:** Real issues and fixes—such as diagnosing physical Ethernet link drops (`Lost carrier`) via cable swap, recovering interrupted `dpkg` states, and keeping container config persistent.
+* Running Ubuntu Server, Docker Engine + Docker Compose, and a self-hosted **Jellyfin** media server reachable over a private Tailscale mesh with no public inbound ports exposed.
 
----
+### 2010 MacBook Pro (`mintbook`)
 
-## Labs & Documentation
+* Configured as a headless, lid-closed Linux Mint Wi-Fi-to-Ethernet bridge with `xrdp` remote access and thermal/power tuning.
 
-* **Enterprise Office Network (Cisco Packet Tracer):** Multi-subnet network design with routing, DHCP relay (`ip helper-address`), and wireless access points, complete with `README.md`, `BUILD_LOG.md`, and topology/verification screenshots.
-* **Troubleshooting & Runbooks:** Plain-English notes covering how I isolate hardware, connectivity, and configuration problems and verify fixes step by step.
-* **Credentials & Training:** Microsoft Applied Skills (Microsoft Entra identities & access, AI research agents), Cisco Networking Academy (Packet Tracer & networking fundamentals), and ongoing Microsoft 365 / cloud study.
+### What I Log:
+* Real faults and fixes—swapping a bad Ethernet cable causing `Lost carrier` drops, recovering interrupted `dpkg` states, and keeping container config persistent.
 
 ---
 
-## Connect
+## Labs & Notes
+
+* **Office Network Topology (Cisco Packet Tracer):** Multi-subnet lab with routers, switches, DHCP, wireless access points, and step-by-step build/troubleshooting notes.
+* **Build Logs & Runbooks:** Plain-English notes on what broke, why it happened, and how it was fixed.
+* **Study & Experiments:** Working through networking, Microsoft 365 / Entra ID, cloud/identity concepts, and practical CLI/AI workflows as I go.
+
+---
+
+## Links
 
 * **LinkedIn:** [linkedin.com/in/kaleb-hall-54021633b](https://www.linkedin.com/in/kaleb-hall-54021633b/)
-* **Location:** Canberra, ACT, Australia
