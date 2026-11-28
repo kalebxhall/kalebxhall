@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Kaleb 👋</h1>
+# 👋 Hey, I'm Kaleb*
 
 <p align="center">Documenting my hands-on IT labs, cloud & identity setups, networking topologies, and AI-assisted automation workflows.</p>
 
