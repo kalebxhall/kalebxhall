@@ -3,7 +3,7 @@
 # Hi, I'm Kaleb 👋
 
 **Tinkering with Linux, homelab gear, networking labs, and AI workflows**  
-Jump to [What I'm Doing](#what-im-doing) · [Homelab](#homelab) · [Labs & Notes](#labs--notes) · [Links](#links)
+Jump to [The Basics](#the-basics) · [Homelab](#homelab) · [Labs & Notes](#labs--notes) · [Links](#links)
 
 </div>
 
