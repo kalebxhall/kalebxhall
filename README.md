@@ -3,13 +3,13 @@
 # Hi, I'm Kaleb 👋
 
 **ICT Support & Homelab Builder | Canberra, ACT**  
-[Jump to At a Glance](#at-a-glance) · [Homelab](#homelab--infrastructure) · [Labs & Docs](#labs--documentation) · [Connect](#connect)
+Jump to [The Basics](#the-basics) · [Homelab](#homelab--infrastructure) · [Labs & Docs](#labs--documentation) · [Connect](#connect)
 
 </div>
 
 ---
 
-## At a Glance
+## The Basics
 
 * **Goal:** Building a career in ICT Service Desk, Systems / Application Support, and Managed Services across Canberra (MSP & APS).
 * **Hands-On Lab:** Repurposed hardware homelab + Cisco Packet Tracer network topologies + documented troubleshooting logs.
