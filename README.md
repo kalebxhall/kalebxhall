@@ -1,7 +1,11 @@
+<div align="center">
+
 # Hi, I'm Kaleb 👋
 
 **ICT Support & Homelab Builder | Canberra, ACT**  
 [Jump to At a Glance](#at-a-glance) · [Homelab](#homelab--infrastructure) · [Labs & Docs](#labs--documentation) · [Connect](#connect)
+
+</div>
 
 ---
 
