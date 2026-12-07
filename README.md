@@ -22,6 +22,7 @@ Jump to [About](#about) · [Repositories](#repositories) · [Current Focus](#cur
 | :--- | :--- | :--- |
 | **[homelab-infrastructure](https://github.com/kalebxhall/homelab-infrastructure)** | Linux, Docker & Tailscale | Multi-node lab (`Ubuntu Server` & `Linux Mint`), Docker Compose stacks, Prometheus/Grafana monitoring, zero-trust mesh networking, and build logs. |
 | **[enterprise-office-network](https://github.com/kalebxhall/enterprise-office-network)** | Networking & Packet Tracer | Multi-subnet office network topology featuring core routing, switches, DHCP/DNS/Mail/File servers, wireless APs, and troubleshooting notes. |
+| **[code](https://github.com/kalebxhall/code)** | Python & Scripting | Small CLI tools and learning scripts, starting with a Python TDEE calculator. |
 
 ---
 
