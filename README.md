@@ -36,4 +36,4 @@ Jump to [About](#about) · [Repositories](#repositories) · [Current Focus](#cur
 
 ## Links
 
-* **LinkedIn:** [linkedin.com/in/kaleb-hall-54021633b](https://www.linkedin.com/in/kaleb-hall-54021633b/)
+* **LinkedIn:** [linkedin.com/in/kaleb-s-hall](https://www.linkedin.com/in/kaleb-s-hall)
